@@ -40,3 +40,6 @@ bin/
 target/
 # Generated JavaDoc
 JavaDoc/
+
+# External library (download separately)
+lib/*.jar

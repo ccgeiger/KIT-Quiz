@@ -1,60 +1,80 @@
-#QuizKIT – Who Wants to Be a Millionaire?
+# QuizKIT – Who Wants to Be a Millionaire?
 
-A Java-based quiz application inspired by "Who Wants to Be a Millionaire?", developed as an individual project during my studies at Karlsruhe Institute of Technology (KIT).
+A Java-based quiz application inspired by *Who Wants to Be a Millionaire?*, developed as an individual project during my studies at Karlsruhe Institute of Technology (KIT).
 
-The application features an interactive graphical interface, dynamically retrieved multiple-choice questions and persistent game statistics.
+The application features an interactive graphical user interface, dynamically retrieved multiple-choice questions and persistent game statistics.
 
+## Screenshots
 
+<!-- Add screenshots of your application here -->
+
+| Start Screen | Gameplay |
+|:------------:|:--------:|
+|    simsa     |  labim   |
 
 ## Features
 
 - **Dynamic Questions:** Retrieve multiple-choice questions from the Open Trivia Database.
 - **Customizable Games:** Choose between 5 and 50 questions per game.
 - **Difficulty Levels:** Select Easy, Medium or Hard.
-- **Interactive Gameplay:** Select answers and receive immediate visual feedback.
-- **Scoring System:** Earn points for correct answers.
-- **Game Statistics:** Keep track of your high score and number of games played.
-- **Persistent History:** Store game results locally using CSV files.
+- **Interactive Gameplay:** Answer multiple-choice questions through a graphical interface.
+- **Scoring System:** Earn 100 points for each correct answer.
+- **Highscore:** Keep track of your highest score.
+- **Game Statistics:** Display the number of games played.
+- **Persistent History:** Store individual answers and game results locally in a CSV file.
 
 ## Technologies
 
-- Java
-- Java Swing
-- Model-View-Controller (MVC)
-- Open Trivia Database API
-- CSV file handling
-- JUnit 5
+- **Java** – Application development
+- **Java Swing** – Graphical user interface
+- **MVC Architecture** – Separation of application logic, user interface and interaction
+- **Open Trivia Database API** – Dynamic question retrieval using the `opentdb4j` library
+- **CSV** – Local data storage
+- **JUnit 5** – Unit testing
 
 ## Project Structure
 
 ```text
-src/
-├── main/
-│   ├── java/de/quiz/
-│   │   ├── controller/
-│   │   ├── model/
-│   │   ├── view/
-│   │   └── QuizApplication.java
-│   └── resources/
-└── test/
-    ├── java/de/quiz/model/
-    └── resources/
+QuizKIT/
+├── src/
+│   ├── main/
+│   │   ├── java/de/quiz/
+│   │   │   ├── controller/
+│   │   │   ├── model/
+│   │   │   ├── view/
+│   │   │   └── QuizApplication.java
+│   │   └── resources/
+│   └── test/
+│       ├── java/de/quiz/model/
+│       └── resources/
+├── lib/
+│   └── opentdb4j-1.0.1.jar
+├── docs/
+│   └── images/
+├── README.md
+└── .gitignore
 ```
 
 ## Architecture
 
 The application follows the Model-View-Controller (MVC) design pattern:
 
-- **Model:** Manages quiz data, game logic, scoring and history.
+- **Model:** Manages quiz data, game logic, scoring and game history.
 - **View:** Provides the graphical user interface using Java Swing.
 - **Controller:** Handles user interactions and connects the model with the views.
 
-## External Dependencies
+## Setup and Installation
+
+### Requirements
+
+- Java Development Kit (JDK)
+- IntelliJ IDEA or another Java IDE
+- Internet connection to retrieve quiz questions
+
+### External Library
 
 The application uses `opentdb4j` to retrieve questions from the Open Trivia Database.
 
-Setup instructions will be provided once the dependency configuration has been finalized.
-
-## Development
-
-This project was developed independently as part of my studies at Karlsruhe Institute of Technology (KIT).
+1. Download `opentdb4j-1.0.1.jar` from the [official KIT download](https://s.kit.edu/opentdb4j-jar).
+2. Create a folder named `lib` in the project root.
+3. Place the downloaded
