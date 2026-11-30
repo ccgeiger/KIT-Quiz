@@ -26,7 +26,7 @@ public class QuizApplication extends JFrame {
      */
     public QuizApplication() {
         // Grundeinstellungen für das Fenster
-        setTitle("QuizKIT - Wer wird Millionär?");
+        setTitle("QuizKIT - Wer wird Millionär? ");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setSize(800, 600);
         setLocationRelativeTo(null); // Zentriert das Fenster auf dem Bildschirm
