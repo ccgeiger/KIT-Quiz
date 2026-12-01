@@ -1,3 +1,4 @@
+
 # QuizKIT – Who Wants to Be a Millionaire?
 
 A Java-based quiz application inspired by *Who Wants to Be a Millionaire?*, developed as an individual project during my studies at Karlsruhe Institute of Technology (KIT).
@@ -6,11 +7,11 @@ The application features an interactive graphical user interface, dynamically re
 
 ## Screenshots
 
-<!-- Add screenshots of your application here -->
-
 | Start Screen | Gameplay |
 |:------------:|:--------:|
-|    simsa     |  labim   |
+|    <img width="787" height="590" alt="Bildschirmfoto 2026-12-01 um 19 54 05" src="https://github.com/user-attachments/assets/451aa61d-f366-4609-99b6-69ad20e57420" />
+     |  <img width="783" height="589" alt="Bildschirmfoto 2026-12-01 um 19 54 49" src="https://github.com/user-attachments/assets/cddbc7db-edad-4eb6-a5de-029c31bfe5e4" />
+   |
 
 ## Features
 
