@@ -10,7 +10,7 @@ The application features an interactive graphical user interface, dynamically re
 
 | Start Screen | Gameplay |
 |:------------:|:--------:|
-|   <img src="./pictures/gamescreenpng"/> |  <img src="./pictures/startscreen.png" />|
+|   <img width="783" height="589"src="./pictures/gamescreenpng"/> |  <img width="783" height="589"src="./pictures/startscreen.png" />|
 
 ## Features
 
