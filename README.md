@@ -10,7 +10,7 @@ The application features an interactive graphical user interface, dynamically re
 
 | Start Screen | Gameplay |
 |:------------:|:--------:|
-|   <img src="./pictures/gamescreenpng"/> |  <img width="783" height="589" alt="Bildschirmfoto 2026-12-01 um 19 54 49" src="https://github.com/user-attachments/assets/37e19835-da9b-43af-8086-fcd1fa128cdd" />|
+|   <img src="./pictures/gamescreenpng"/> |  <img src="./pictures/startscreen.png" />|
 
 ## Features
 
